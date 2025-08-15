@@ -1,4 +1,4 @@
-Shader Cache is a storage of precompiled shaders created by games and 3D applications (DirectX, Vulkan, OpenGL).
+Shader Cache Nvidia/AMD/Intel is a storage of precompiled shaders created by games and 3D applications (DirectX, Vulkan, OpenGL).
 It saves optimized shader data to speed up loading times when they’re used again.
 Over time, this cache can grow large or store outdated/broken files, which can cause:
 
@@ -25,6 +25,8 @@ After updating GPU drivers.
 When you experience sudden stutters despite having powerful hardware.
 
 Occasionally, as preventive maintenance.
+
+
 
 Note:
 The first time you run a game after clearing the cache, it may load slower because the cache is being rebuilt.
